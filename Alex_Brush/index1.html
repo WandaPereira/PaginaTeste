@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>?????????</title>
+    <style>
+        @media (max-width: 600px) {
+            #botao {
+                padding: 20px 40px;
+                font-size: 20px;
+            }
+        }
+
+        #mensagem {
+        position: fixed;   /* fica sempre visível no topo */
+        top: 50px;         /* distância do topo */
+        left: 50%;
+        transform: translateX(-50%); /* centraliza horizontalmente */
+        font-size: 22px;
+        font-weight: bold;
+        color: #6e473b;       /* cor do texto */
+        padding: 8px 16px;
+}
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #E1d4c2, #a48d78, #6e473b);
+            /* fundo exemplo */
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+            /* impede rolagem no mobile */
+        }
+
+        #botao {
+            position: absolute;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: #6d4c41;
+            color: white;
+            transition: 0.3s;
+            touch-action: manipulation;
+        }
+
+        #botao:hover {
+            background-color: #3e2723;
+        }
+        #pp{
+            position: fixed;
+            top: 10px;
+            right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="mensagem">Quanto tempo você ainda vai insistir?</div>
+
+    <button id="botao">Clique em mim!</button>
+
+    <script>
+        const botao = document.getElementById("botao");
+        let cliques = 0;
+
+        botao.addEventListener("click", () => {
+            cliques++;
+
+            if (cliques < 20) {
+                // pega tamanho da tela
+                const largura = window.innerWidth - botao.offsetWidth;
+                const altura = window.innerHeight - botao.offsetHeight;
+
+                // gera posição aleatória
+                const x = Math.floor(Math.random() * largura);
+                const y = Math.floor(Math.random() * altura);
+
+                // move o botão
+                botao.style.left = x + "px";
+                botao.style.top = y + "px";
+            } else {
+                // Redireciona na 20ª vez
+                window.location.href = "index2.html";
+            }
+        });
+    </script>
+</body>
+
+</html>

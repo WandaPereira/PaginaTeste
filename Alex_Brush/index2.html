@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Carta — Estilo Renascentista</title>
+  <style>
+    /* Substitua os nomes dos arquivos em url(...) pelo caminho/nomes da fonte que você baixou */
+    @font-face {
+      font-family: 'MinhaFonte';
+      src: url('AlexBrush-Regular.ttf') format('woff2'),
+           url('OLF.txt') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+    @media (max-width: 600px) {
+  #botao {
+    padding: 20px 40px;
+    font-size: 20px;
+    touch-action: manipulation;
+  }}
+
+    :root{
+      --paper-width: 760px;
+      --paper-padding: 48px;
+      --paper-bg: #fffdf6;
+      --paper-border: #e6dcca;
+    }
+
+    html,body{height:100%;
+      margin:0;
+      font-family: Georgia, 'Times New Roman', serif;
+      background:#e2d2b4;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow: hidden; /* impede rolagem no mobile */
+    }
+
+    .paper{
+      background-image: url(1.jpg);
+      width:var(--paper-width);
+      max-width:calc(100% - 32px);
+      border:1px solid var(--paper-border);
+      box-shadow: 0 8px 30px rgba(30,30,30,0.12);
+      padding:var(--paper-padding);
+      border-radius:8px;
+    }
+
+    .letter{
+      text-align:center;
+      min-height:360px;
+      outline:none;
+      white-space:pre-wrap;
+      line-height:1.6;
+      font-size:30px;
+      font-family: 'MinhaFonte', Georgia, 'Times New Roman', serif; /* usa sua fonte baixada */
+      color:#222;
+      font-weight: bolder;
+
+    }
+
+
+  </style>
+</head>
+<body>
+  <div class="paper">
+
+    <div id="letter" class="letter" contenteditable="true" spellcheck="true">
+
+
+Vá e pegue uma estrela cadente,
+Pegue com uma criança uma raiz de mandrágora,
+Diga-me para onde foram todos os anos passados,
+Ou quem descobriu o rastro do vento noturno,
+Ensine-me a ouvir as sereias cantando,
+Ou a guardar-se do suspiro ardente da inveja,
+E descubra
+Que vento serve para impelir uma mente honesta,
+
+Assim descobrirás, sem nunca explicar,
+que o amor é dor que consola,
+prisão que liberta,
+e eternidade vivida num só instante.
+
+
+    </div>
+
+
+    </div>
+  </div>
+
+</body>
+</html>
